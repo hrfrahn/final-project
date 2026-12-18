@@ -23,3 +23,5 @@ The MTA publishes average speeds between stops each month (most recent data is f
 So if we compare to our speed calculation, we find a roughly 10% increase in speed after the bus lane was installed on Flatbush. Before publishing this, though, I'd want to speak to someone at the MTA about how they track speed (to make sure my algorithm isn't missing something obvious). 
 
 Also, we could just wait until the MTA updates their historical speed data to include December 2026 (after bus lane installation) and then compare that to before installation; that would head off any possible complaints about our speed tracking methodology. 
+
+note: this section needs a app token for NYC open data; get one by [creating an account](https://data.cityofnewyork.us/signup) and going to Developer Settings. 
